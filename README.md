@@ -1,139 +1,79 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=230&color=0:080B19,45:312E81,100:06B6D4&text=RAVINDU%20VIBHOOSHITHA&fontColor=FFFFFF&fontSize=38&fontAlignY=37&desc=Software%20Developer%20%7C%20Building%20Digital%20Experiences&descAlignY=58&animation=fadeIn" width="100%" alt="Profile banner"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:0B1026,50:4338CA,100:06B6D4&text=RAVINDU%20%7C%20DEVELOPER&fontColor=ffffff&fontSize=39&fontAlignY=38&desc=Building%20Digital%20Experiences%20%26%20Business%20Solutions&descAlignY=60&animation=fadeIn" width="100%" alt="Developer banner" />
 
-<a href="https://github.com/YOUR_USERNAME"><img src="https://img.shields.io/badge/GitHub-Explore%20My%20Work-111827?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
-<img src="https://komarev.com/ghpvc/?username=YOUR_USERNAME&style=for-the-badge&color=06b6d4" alt="Profile views"/>
+### 👋 Hey, I'm Ravindu
 
-### 👋 Hey there! Welcome to my developer space.
+**Full-stack development • Odoo customization • Mobile apps • Automation**
 
-**ERP Engineering • Full-Stack Development • Mobile Apps • Automation**
-
-I build practical, scalable software — from custom Odoo ERP solutions to modern web applications, mobile apps, APIs, and business automation.
+[![GitHub followers](https://img.shields.io/github/followers/YOUR_USERNAME?style=for-the-badge&logo=github&label=Followers&color=6366f1)](https://github.com/YOUR_USERNAME?tab=followers)
+![Profile views](https://komarev.com/ghpvc/?username=YOUR_USERNAME&style=for-the-badge&color=06b6d4)
 
 </div>
 
 ---
 
-## ⚡ What I Build
+### ⚡ About me
 
-<table>
-<tr>
-<td width="50%" valign="top">
-
-### 🟣 Odoo & ERP
-Custom Odoo modules, POS extensions, manufacturing workflows, dashboards, accounting integrations, and business automation.
-
-**[Explore Odoo projects](https://github.com/YOUR_USERNAME?tab=repositories&q=odoo&type=&language=)**
-
-</td>
-<td width="50%" valign="top">
-
-### 📱 Mobile Applications
-Cross-platform apps, business mobile solutions, inventory and employee workflows.
-
-**[Explore mobile projects](https://github.com/YOUR_USERNAME?tab=repositories&q=mobile&type=&language=)**
-
-</td>
-</tr>
-<tr>
-<td valign="top">
-
-### 🌐 Web Applications
-Interactive dashboards, business platforms, admin portals, and full-stack systems.
-
-**[Explore web apps](https://github.com/YOUR_USERNAME?tab=repositories&q=webapp&type=&language=)**
-
-</td>
-<td valign="top">
-
-### 🎨 Websites
-Fast, responsive websites with modern UI, thoughtful UX, and clean architecture.
-
-**[Explore websites](https://github.com/YOUR_USERNAME?tab=repositories&q=site&type=&language=)**
-
-</td>
-</tr>
-<tr>
-<td valign="top">
-
-### 🔌 APIs & Integrations
-Backend services, third-party integrations, payment workflows, and connected systems.
-
-**[Explore APIs](https://github.com/YOUR_USERNAME?tab=repositories&q=api&type=&language=)**
-
-</td>
-<td valign="top">
-
-### 🛠️ Developer Tools
-Scripts, utilities, automations, data migration tools, and internal productivity systems.
-
-**[Explore tools](https://github.com/YOUR_USERNAME?tab=repositories&q=tool&type=&language=)**
-
-</td>
-</tr>
-</table>
-
----
-
-## 🧰 Tech Stack
-
-<div align="center">
-
-**Languages & Frameworks**
-
-<img src="https://skillicons.dev/icons?i=python,js,ts,react,nextjs,flutter,dart,html,css&perline=9" alt="Languages and frameworks"/>
-
-**Backend, Data & Infrastructure**
-
-<img src="https://skillicons.dev/icons?i=postgres,docker,linux,ubuntu,nginx,git,github,vscode&perline=8" alt="Backend and tools"/>
-
-</div>
-
----
-
-## 🚀 Featured Engineering Areas
-
-```text
-╔══════════════════════════════════════════════════════╗
-║                   DEVELOPMENT LAB                    ║
-╠══════════════════════════════════════════════════════╣
-║  [01] ODOO        → POS • Manufacturing • Accounting ║
-║  [02] WEB         → React • Next.js • Dashboards      ║
-║  [03] MOBILE      → Flutter • Android • iOS           ║
-║  [04] BACKEND     → APIs • PostgreSQL • Integrations  ║
-║  [05] DEVOPS      → Ubuntu • Docker • Nginx           ║
-║  [06] AUTOMATION  → Workflows • Productivity Tools    ║
-╚══════════════════════════════════════════════════════╝
+```typescript
+const developer = {
+  name: "Ravindu",
+  focus: ["Odoo ERP", "Web Apps", "Mobile Apps", "Automation"],
+  stack: ["Python", "JavaScript", "TypeScript", "React", "Next.js", "Flutter"],
+  philosophy: "Build useful things. Keep improving."
+};
 ```
 
----
+### 🗂️ Explore my work
 
-## 📊 GitHub Activity
+> Each category links to repositories tagged with that topic. Add topics to your repositories on GitHub to make these filters work.
+
+| | Project area | Explore |
+|:--:|---|---|
+| 🟣 | **Odoo Modules** — ERP customizations, POS, manufacturing and integrations | [View modules](https://github.com/YOUR_USERNAME?tab=repositories&q=&type=&language=&sort=&topic=odoo) |
+| 📱 | **Mobile Apps** — Flutter, Android and iOS applications | [View apps](https://github.com/YOUR_USERNAME?tab=repositories&q=&type=&language=&sort=&topic=mobile) |
+| 💻 | **Web Applications** — dashboards and business systems | [View web apps](https://github.com/YOUR_USERNAME?tab=repositories&q=&type=&language=&sort=&topic=webapp) |
+| 🌐 | **Websites** — corporate and customer-facing websites | [View websites](https://github.com/YOUR_USERNAME?tab=repositories&q=&type=&language=&sort=&topic=website) |
+| ⚙️ | **APIs & Integrations** — services and backend systems | [View APIs](https://github.com/YOUR_USERNAME?tab=repositories&q=&type=&language=&sort=&topic=api) |
+| 🧰 | **Tools & Automation** — utilities and developer workflows | [View tools](https://github.com/YOUR_USERNAME?tab=repositories&q=&type=&language=&sort=&topic=internal-tool) |
+
+### 🛠️ Technologies
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117" alt="GitHub stats"/>
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117" alt="Most used languages"/>
-
-<img src="https://streak-stats.demolab.com?user=YOUR_USERNAME&theme=tokyonight&hide_border=true&background=0D1117" alt="Contribution streak"/>
+<img src="https://skillicons.dev/icons?i=python,js,ts,react,nextjs,nodejs,flutter,dart,postgres,docker,git,github,linux,vscode&perline=7" alt="Technology icons" />
 
 </div>
 
-> Statistics and badges depend on third-party image services. If a service is unavailable or rate-limited, its graphic may not display. Private contributions may not be fully represented.
-
----
-
-## 🤝 Let's Connect
+### 📈 GitHub activity
 
 <div align="center">
 
-<a href="https://github.com/YOUR_USERNAME"><img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github" alt="GitHub"/></a>
-<!-- Add your real LinkedIn URL below when ready. -->
-<!-- <a href="https://www.linkedin.com/in/YOUR_LINKEDIN/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin" alt="LinkedIn"/></a> -->
+<img src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&hide_border=true&theme=tokyonight" height="165" alt="GitHub statistics" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&hide_border=true&theme=tokyonight" height="165" alt="Most used languages" />
 
-**Code. Create. Improve. Repeat.**
+</div>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=100&section=footer&color=0:06B6D4,100:312E81" width="100%" alt="Footer"/>
+<details>
+<summary><b>📌 Repository naming standards</b></summary>
+
+| Category | Example name | Topic |
+|---|---|---|
+| Odoo | `odoo19-bank-statement` | `odoo` |
+| Mobile | `mobile-attendance` | `mobile` |
+| Web app | `webapp-dashboard` | `webapp` |
+| Website | `site-company` | `website` |
+| API | `api-notifications` | `api` |
+| Tool | `tool-backup-manager` | `internal-tool` |
+
+</details>
+
+---
+
+<div align="center">
+
+**💡 Build • Test • Improve • Ship**
+
+<img src="https://capsule-render.vercel.app/api?type=waving&height=110&section=footer&color=0:06B6D4,50:4338CA,100:0B1026" width="100%" alt="Footer" />
 
 </div>
