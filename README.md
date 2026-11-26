@@ -1,84 +1,139 @@
 <div align="center">
 
-# CYBERAKO
+<img src="https://capsule-render.vercel.app/api?type=waving&height=230&color=0:080B19,45:312E81,100:06B6D4&text=RAVINDU%20VIBHOOSHITHA&fontColor=FFFFFF&fontSize=38&fontAlignY=37&desc=Software%20Developer%20%7C%20Building%20Digital%20Experiences&descAlignY=58&animation=fadeIn" width="100%" alt="Profile banner"/>
 
-### SOFTWARE DEVELOPMENT HUB
+<a href="https://github.com/YOUR_USERNAME"><img src="https://img.shields.io/badge/GitHub-Explore%20My%20Work-111827?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
+<img src="https://komarev.com/ghpvc/?username=YOUR_USERNAME&style=for-the-badge&color=06b6d4" alt="Profile views"/>
 
-**Building software. Empowering businesses.**
+### 👋 Hey there! Welcome to my developer space.
 
-A central place for Cyberako developers to discover projects, access source code, and follow development standards.
+**ERP Engineering • Full-Stack Development • Mobile Apps • Automation**
+
+I build practical, scalable software — from custom Odoo ERP solutions to modern web applications, mobile apps, APIs, and business automation.
 
 </div>
 
 ---
 
-## Project Directory
+## ⚡ What I Build
 
-Use the category links below to browse repositories in the Cyberako organization. These links use GitHub repository topics, so add the recommended topics to each repository.
+<table>
+<tr>
+<td width="50%" valign="top">
 
-| Category | What you'll find | Browse repositories |
-|---|---|---|
-| 🟣 **Odoo Modules** | Odoo custom modules, ERP extensions and integrations | [Browse Odoo repositories](https://github.com/orgs/YOUR-ORG/repositories?q=topic%3Aodoo) |
-| 📱 **Mobile Applications** | Android, iOS and Flutter applications | [Browse Mobile repositories](https://github.com/orgs/YOUR-ORG/repositories?q=topic%3Amobile) |
-| 🌐 **Web Applications** | Business systems, dashboards and customer portals | [Browse Web App repositories](https://github.com/orgs/YOUR-ORG/repositories?q=topic%3Awebapp) |
-| 🖥️ **Websites** | Corporate websites and client websites | [Browse Website repositories](https://github.com/orgs/YOUR-ORG/repositories?q=topic%3Awebsite) |
-| ⚙️ **Backend & APIs** | Backend services, APIs and system integrations | [Browse API repositories](https://github.com/orgs/YOUR-ORG/repositories?q=topic%3Aapi) |
-| 🧰 **Internal Tools** | Developer utilities, automation and internal systems | [Browse Tools repositories](https://github.com/orgs/YOUR-ORG/repositories?q=topic%3Ainternal-tool) |
+### 🟣 Odoo & ERP
+Custom Odoo modules, POS extensions, manufacturing workflows, dashboards, accounting integrations, and business automation.
 
-> Replace `YOUR-ORG` in the links with your exact GitHub organization login.
+**[Explore Odoo projects](https://github.com/YOUR_USERNAME?tab=repositories&q=odoo&type=&language=)**
 
-## Repository Standards
+</td>
+<td width="50%" valign="top">
 
-To keep the organization easy to navigate, every repository should have:
+### 📱 Mobile Applications
+Cross-platform apps, business mobile solutions, inventory and employee workflows.
 
-- A clear, consistent repository name.
-- A short description explaining what the project does.
-- At least one category topic.
-- A README with setup, configuration, development and deployment instructions.
-- An assigned maintainer or owning team.
+**[Explore mobile projects](https://github.com/YOUR_USERNAME?tab=repositories&q=mobile&type=&language=)**
 
-### Recommended naming
+</td>
+</tr>
+<tr>
+<td valign="top">
 
-| Project type | Naming example | Required topic |
-|---|---|---|
-| Odoo module | `odoo19-bank-statement` | `odoo` |
-| Mobile app | `mobile-attendance` | `mobile` |
-| Web application | `webapp-dashboard` | `webapp` |
-| Website | `site-cyberako` | `website` |
-| Backend/API | `api-notifications` | `api` |
-| Internal tool | `tool-backup-manager` | `internal-tool` |
+### 🌐 Web Applications
+Interactive dashboards, business platforms, admin portals, and full-stack systems.
 
-## Development Workflow
+**[Explore web apps](https://github.com/YOUR_USERNAME?tab=repositories&q=webapp&type=&language=)**
 
-1. Create a branch for each feature or bug fix.
-2. Commit changes with clear messages.
-3. Open a Pull Request for review.
-4. Run the required tests and checks.
-5. Merge only after the required approval.
-6. Tag stable releases using semantic versioning, for example `v1.0.0`.
+</td>
+<td valign="top">
 
-## Security & Access
+### 🎨 Websites
+Fast, responsive websites with modern UI, thoughtful UX, and clean architecture.
 
-- Never commit passwords, API keys, tokens or production credentials.
-- Use approved secret storage for sensitive configuration.
-- Give repository access according to project responsibilities.
-- Keep production branches protected.
-- Remove access when a team member leaves the company.
-- Report exposed credentials or security issues to the project maintainer immediately.
+**[Explore websites](https://github.com/YOUR_USERNAME?tab=repositories&q=site&type=&language=)**
 
-## Useful Links
+</td>
+</tr>
+<tr>
+<td valign="top">
 
-- [Cyberako GitHub Organization](https://github.com/YOUR-ORG)
-- [All organization repositories](https://github.com/orgs/YOUR-ORG/repositories)
-- [GitHub Projects](https://github.com/orgs/YOUR-ORG/projects)
-- [GitHub Documentation](https://docs.github.com/)
+### 🔌 APIs & Integrations
+Backend services, third-party integrations, payment workflows, and connected systems.
+
+**[Explore APIs](https://github.com/YOUR_USERNAME?tab=repositories&q=api&type=&language=)**
+
+</td>
+<td valign="top">
+
+### 🛠️ Developer Tools
+Scripts, utilities, automations, data migration tools, and internal productivity systems.
+
+**[Explore tools](https://github.com/YOUR_USERNAME?tab=repositories&q=tool&type=&language=)**
+
+</td>
+</tr>
+</table>
 
 ---
 
+## 🧰 Tech Stack
+
 <div align="center">
 
-**CYBERAKO · SOFTWARE DEVELOPMENT TEAM**
+**Languages & Frameworks**
 
-*Collaborate • Build • Review • Release*
+<img src="https://skillicons.dev/icons?i=python,js,ts,react,nextjs,flutter,dart,html,css&perline=9" alt="Languages and frameworks"/>
+
+**Backend, Data & Infrastructure**
+
+<img src="https://skillicons.dev/icons?i=postgres,docker,linux,ubuntu,nginx,git,github,vscode&perline=8" alt="Backend and tools"/>
+
+</div>
+
+---
+
+## 🚀 Featured Engineering Areas
+
+```text
+╔══════════════════════════════════════════════════════╗
+║                   DEVELOPMENT LAB                    ║
+╠══════════════════════════════════════════════════════╣
+║  [01] ODOO        → POS • Manufacturing • Accounting ║
+║  [02] WEB         → React • Next.js • Dashboards      ║
+║  [03] MOBILE      → Flutter • Android • iOS           ║
+║  [04] BACKEND     → APIs • PostgreSQL • Integrations  ║
+║  [05] DEVOPS      → Ubuntu • Docker • Nginx           ║
+║  [06] AUTOMATION  → Workflows • Productivity Tools    ║
+╚══════════════════════════════════════════════════════╝
+```
+
+---
+
+## 📊 GitHub Activity
+
+<div align="center">
+
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117" alt="GitHub stats"/>
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117" alt="Most used languages"/>
+
+<img src="https://streak-stats.demolab.com?user=YOUR_USERNAME&theme=tokyonight&hide_border=true&background=0D1117" alt="Contribution streak"/>
+
+</div>
+
+> Statistics and badges depend on third-party image services. If a service is unavailable or rate-limited, its graphic may not display. Private contributions may not be fully represented.
+
+---
+
+## 🤝 Let's Connect
+
+<div align="center">
+
+<a href="https://github.com/YOUR_USERNAME"><img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github" alt="GitHub"/></a>
+<!-- Add your real LinkedIn URL below when ready. -->
+<!-- <a href="https://www.linkedin.com/in/YOUR_LINKEDIN/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin" alt="LinkedIn"/></a> -->
+
+**Code. Create. Improve. Repeat.**
+
+<img src="https://capsule-render.vercel.app/api?type=waving&height=100&section=footer&color=0:06B6D4,100:312E81" width="100%" alt="Footer"/>
 
 </div>
